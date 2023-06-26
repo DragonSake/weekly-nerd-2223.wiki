@@ -1,2 +1,2 @@
 ## Weekly Nerds
-* [Weekly Nerd 1](https://github.com/DutchEllie/meesterproef-2223/wiki/Agenda)
+* [Weekly Nerd 1](https://github.com/DragonSake/weekly-nerd-2223/wiki/Weekly-Nerd-1)
