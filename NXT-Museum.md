@@ -18,14 +18,27 @@ Bronnen:
 
 ### Realtime
 
+De gepresenteerde digitale kunstwerken visualiseren de context waarin de makers van vandaag de kunstbewegingen van morgen aanwakkeren. Er worden per seizoen nieuwe werken gepresenteerd. Realtime speelt in op de snelle ontwikkelingen in digitale technologie. De kunstenaars zijn altijd op de hoogte van de nieuwste ontwikkelingen en bieden vernieuwende perspectieven op innovatie.
+
+Bron: https://nxtmuseum.com/nl/tentoonstelling/realtime/
+
 ***
 
-Geef een korte beschrijving van de tentoonstelling. Waar gaat het over? Welke technologieën en technieken worden gebruikt?
-
 ### Technische analyse
-Bespreek de technische aspecten van de tentoonstelling. Hoe wordt gebruik gemaakt van systemen, back-end, front-end of andere interfaces en/of andere technologieën die je hebt geleerd?
+Het kunstwerk ENTER is gemaakt door Ksawery Kirklewski. Je gebruikt de technologie al als je er in de buurt van staat. Het neemt data op en opload die. Dit kunstwerk gebruikt infrarood om de gebruiker te analyseren en af te meten en via ledstrips wordt jij pixelachtig weergegeven.
 
-### Analyse van het ontwerp: 
-Bespreek het ontwerp en de interactieve aspecten van de tentoonstelling. Hoe worden de principes van interactie en visual design gebruikt?
+Bron: https://nxtmuseum.com/nl/artist/enter-ksawery-kirklewski/
 
-### Reflectie: Denk na over hoe de tentoonstelling je perceptie van webdesign en -ontwikkeling verandert. Welke nieuwe inzichten of perspectieven heb je gekregen? Hoe zou dit je toekomstige projecten of benadering van webdesign en -ontwikkeling kunnen beïnvloeden?
+***
+
+### Analyse van het ontwerp
+
+Achter het gordijn zit een kleine donkere ruimte waar ledstrips hangen. Het contrast is goed, want de ledstips zijn goed te zien in het donker. Er worden niet alle kleuren gebruikt. De kleuren die gebruikt worden zijn blauw, rood, groen, wit, geel en oranje. Met infrarood word jij gescant en pixelachtig weergegeven. 
+
+### Reflectie
+
+Als het mogelijk zou zijn zou ik misschien een website kunnen maken die door middel van jouw webcam jou kan scannen en met een single div en een box-shadow jou na kunnen maken in pixelart.
+
+Ik vond dit kunstwerk het meest interessant, want het was interactief. Er was geen stopmoment en het bleef alleen maar door gaan. 
+
+![image](https://github.com/DragonSake/weekly-nerd-2223/assets/40611000/90ddfd59-dcda-40e5-9642-587e3ffb1dec)
