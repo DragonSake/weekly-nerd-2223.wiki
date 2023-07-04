@@ -4,7 +4,7 @@ Na de Weekly Nerd van Chanel Mepschen, hebben we besloten om Svelte te gebruiken
 
 ***
 
-## Introductie - wat is Svelte
+## Introductie - wat is Svelte?
 
 Svelte is een open-source JavaScript-framework dat is ontworpen om efficiënte webapplicaties te bouwen. De meeste verwerking vindt plaats tijdens de bouwfase waarbij Svelte je code omzet in optimale JavaScript-code.
 
