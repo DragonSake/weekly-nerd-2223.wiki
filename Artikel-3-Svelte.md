@@ -272,3 +272,7 @@ import Usercard from './components/Usercard.svelte';
 	}
 </style>
 ```
+
+## Conclusie
+
+Ik vond het gebruiken best handig. Het was makkelijk om te leren en gebruiken. Je maakt de component volledig in Svelte en vervolgens importeer je deze. Het zetten in een component is handig, als je dat vaker gaat gebruiken.
