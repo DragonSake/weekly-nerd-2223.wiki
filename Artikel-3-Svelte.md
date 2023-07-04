@@ -31,7 +31,7 @@ import Usercard from './components/Usercard.svelte';
 <Usercard />
 ```
 
-```ts
+```js
 <script lang="ts">
 	export let user: {
 		firstName: string;
