@@ -21,7 +21,7 @@ GSAP is ontwikkeld door GreenSock. Het is een JavaScript-bibliotheek die speciaa
 ```js
 import { gsap } from "gsap";
 
-// Selecteer het element dat je wilt animieren
+// Selecteer het element dat je wilt animeren
 const element = document.querySelector('.mijn-element');
 
 // Maak een nieuwe animatie met GSAP
