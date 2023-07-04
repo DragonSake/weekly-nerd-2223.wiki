@@ -40,7 +40,7 @@ const element = document.querySelector('.mijn-element');
 
 ### Timelines
 
-Timeline is een tool die je gebruikt om je tweens te bepalen. Hiermee kun je complexe animaties maken.
+Timeline is een tool die je gebruikt om de timing van je tweens te bepalen. Hiermee kun je complexe animaties maken.
 
 Voorbeeldcode:
 ```js
