@@ -35,6 +35,8 @@ Bron: https://nxtmuseum.com/nl/artist/enter-ksawery-kirklewski/
 
 Achter het gordijn zit een kleine donkere ruimte waar ledstrips hangen. Het contrast is goed, want de ledstips zijn goed te zien in het donker. Er worden niet alle kleuren gebruikt. De kleuren die gebruikt worden zijn blauw, rood, groen, wit, geel en oranje. Met infrarood word jij gescant en pixelachtig weergegeven. 
 
+***
+
 ### Reflectie
 
 Als het mogelijk zou zijn zou ik misschien een website kunnen maken die door middel van jouw webcam jou kan scannen en met een single div en een box-shadow jou na kunnen maken in pixelart.
