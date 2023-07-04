@@ -39,6 +39,6 @@ Achter het gordijn zit een kleine donkere ruimte waar ledstrips hangen. Het cont
 
 Als het mogelijk zou zijn zou ik misschien een website kunnen maken die door middel van jouw webcam jou kan scannen en met een single div en een box-shadow jou na kunnen maken in pixelart.
 
-Ik vond dit kunstwerk het meest interessant, want het was interactief. Er was geen stopmoment en het bleef alleen maar door gaan. 
+Ik vond dit kunstwerk het meest interessant, want het was interactief. Er was geen stopmoment en het bleef alleen maar door gaan, terwijl de rest van de kunstwerken een begin en eind had (of niet zo interessant waren voor mij). 
 
 ![image](https://github.com/DragonSake/weekly-nerd-2223/assets/40611000/90ddfd59-dcda-40e5-9642-587e3ffb1dec)
