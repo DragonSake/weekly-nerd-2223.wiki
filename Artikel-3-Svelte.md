@@ -25,7 +25,7 @@ Svelte is een open-source JavaScript-framework dat is ontworpen om efficiënte w
 
 Ik heb een usercard component gemaakt met Svelte. Deze component bevat deelnemersinformatie, vaardigheden en sterren. De code bevat variabelen, event handlers en CSS. Het wordt gebruikt om de deelnemers profiel te laten zien tijdens het geven van een beoordeling
 
-```HTML
+```js
 import Usercard from './components/Usercard.svelte';
 
 <Usercard />
