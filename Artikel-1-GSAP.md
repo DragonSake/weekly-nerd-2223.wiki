@@ -38,6 +38,24 @@ const element = document.querySelector('.mijn-element');
 });
 ```
 
+### Timelines
+
+Timeline is een tool die je gebruikt om je tweens te bepalen. Hiermee kun je complexe animaties maken.
+
+Voorbeeldcode:
+```js
+const tl = gsap.timeline({repeat: 2, repeatDelay: 1});
+tl.to("#id", {x: 500, duration: 1});
+tl.to("#id", {y: 100, duration: 2});
+tl.to("#id", {opacity: 0.5, duration: 3});
+
+tl.pause();
+tl.resume();
+tl.seek(1.5);
+tl.reverse();
+
+```
+
 ***
 
 ## Conclusie
